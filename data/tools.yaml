@@ -3094,10 +3094,10 @@
         - https://currentstatus.page/
       notes: 90-day day-by-day uptime history with percentage per service.
     api:
-      value: unknown
+      value: unsupported
       verified_at: 2026-11-30
-      notes: Not mentioned in public documentation.
+      notes: Coming soon on roadmap.
     integrations:
-      value: unknown
+      value: unsupported
       verified_at: 2026-11-30
-      notes: Not mentioned in public documentation.
+      notes: Coming soon on roadmap.
