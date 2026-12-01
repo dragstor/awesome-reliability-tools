@@ -2971,3 +2971,27 @@
       verified_at: 2026-09-24
       sources:
         - https://github.com/statping-ng/statping-ng
+
+- id: dns_notify
+  name: DNS Notify
+  homepage: https://dnsnotify.com/
+  description: Hosted DNS change monitoring with record history and email alerts, plus nameserver changes and SSL certificate and domain expiry monitoring.
+  categories:
+    - monitoring
+  deployment:
+    hosted: true
+    self_hosted: false
+  open_source: false
+  features:
+    dns_monitoring:
+      value: supported
+      verified_at: 2026-12-01
+      sources:
+        - https://dnsnotify.com/dns-change-monitoring/
+        - https://dnsnotify.com/methodology/
+      notes: Monitors public record values against a baseline and emails the previous and new values when they change.
+    ssl_monitoring:
+      value: supported
+      verified_at: 2026-12-01
+      sources:
+        - https://dnsnotify.com/ssl-certificate-expiry-monitoring/

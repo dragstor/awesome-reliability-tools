@@ -40,6 +40,7 @@ A claim marked **Unknown / unverified** does not mean unsupported. It means we h
 | [Checkly](https://www.checklyhq.com) | Active | Yes | — | — | Yes | Yes | No | No |
 | [Checkmate](https://checkmate.so) | Active | Yes | Yes | — | Yes | No | Yes | Yes |
 | [Cronitor](https://cronitor.io) | Active | Yes | Yes | — | Yes | Yes | No | No |
+| [DNS Notify](https://dnsnotify.com/) | Active | Yes | — | — | — | Yes | No | No |
 | [Gatus](https://gatus.io) | Active | Yes | — | — | Yes | Yes | Yes | Yes |
 | [Grafana OnCall](https://grafana.com/products/oncall) | Archived | — | — | Yes | — | Yes | Yes | Yes |
 | [HetrixTools](https://hetrixtools.com) | Active | Yes | — | — | Yes | Yes | No | No |
@@ -85,6 +86,7 @@ A claim marked **Unknown / unverified** does not mean unsupported. It means we h
 | [Checkly](https://www.checklyhq.com) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
 | [Checkmate](https://checkmate.so) | Yes | Yes | Yes | ? | Yes | ? | Yes | Yes | No | Yes | Yes | 2026-09-24 |
 | [Cronitor](https://cronitor.io) | Yes | ? | Yes | Yes | ? | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
+| [DNS Notify](https://dnsnotify.com/) | ? | Yes | ? | ? | ? | ? | Yes | ? | Yes | No | No | 2026-12-01 |
 | [Gatus](https://gatus.io) | Yes | Yes | Yes | Yes | Yes | ? | Yes | Yes | Yes | Yes | Yes | 2026-09-24 |
 | [HetrixTools](https://hetrixtools.com) | ? | ? | Yes | ? | ? | Yes | Yes | ? | Yes | No | No | 2026-09-24 |
 | [Hyperping](https://hyperping.com) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
