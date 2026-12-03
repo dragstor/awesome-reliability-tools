@@ -64,6 +64,7 @@ A claim marked **Unknown / unverified** does not mean unsupported. It means we h
 | [StatusPage.me](https://statuspage.me/) | Active | Yes | Yes | Yes | Yes | Yes | No | No |
 | [StatusPal](https://statuspal.io) | Active | Yes | Yes | — | Yes | Yes | No | No |
 | [Statuspage](https://www.atlassian.com/software/statuspage) | Active | — | — | — | Yes | Yes | No | No |
+| [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) | Active | Yes | Yes | — | Yes | Yes | No | No |
 | [UpDown.io](https://updown.io) | Active | Yes | — | — | Yes | Yes | No | No |
 | [Upptime](https://github.com/upptime/upptime) | Active | Yes | Yes | — | Yes | No | Yes | Yes |
 | [Uptime Kuma](https://uptime.kuma.pet) | Active | Yes | — | — | Yes | No | Yes | Yes |
@@ -100,6 +101,7 @@ A claim marked **Unknown / unverified** does not mean unsupported. It means we h
 | [Statping-ng](https://statping-ng.github.io) | ? | ? | Yes | ? | ? | ? | ? | ? | No | Yes | Yes | 2026-09-24 |
 | [StatusPage.me](https://statuspage.me/) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
 | [StatusPal](https://statuspal.io) | ? | ? | Yes | ? | ? | ? | ? | ? | Yes | No | No | 2026-09-24 |
+| [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) | ? | ? | Yes | Yes | ? | ? | ? | Yes | Yes | No | No | 2026-12-03 |
 | [UpDown.io](https://updown.io) | ? | ? | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
 | [Upptime](https://github.com/upptime/upptime) | ? | ? | Yes | ? | ? | ? | ? | ? | No | Yes | Yes | 2026-09-24 |
 | [Uptime Kuma](https://uptime.kuma.pet) | Yes | Yes | Yes | Yes | Yes | ? | Yes | Yes | No | Yes | Yes | 2026-09-24 |
@@ -130,6 +132,7 @@ A claim marked **Unknown / unverified** does not mean unsupported. It means we h
 | [StatusHub](https://statushub.com) | Yes | Yes | Yes | ? | Yes | No | No | 2026-09-24 |
 | [StatusPage.me](https://statuspage.me/) | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
 | [StatusPal](https://statuspal.io) | Yes | Yes | Yes | ? | Yes | No | No | 2026-09-24 |
+| [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) | ? | Yes | ? | ? | Yes | No | No | 2026-12-03 |
 | [Upptime](https://github.com/upptime/upptime) | Yes | Yes | ? | ? | No | Yes | Yes | 2026-09-24 |
 | [Uptime.com](https://uptime.com) | No | Yes | Yes | ? | Yes | No | No | 2026-09-24 |
 | [ilert](https://www.ilert.com) | Yes | Yes | Yes | ? | Yes | No | No | 2026-09-24 |
@@ -184,6 +187,7 @@ A claim marked **Unknown / unverified** does not mean unsupported. It means we h
 | [StatusPage.me](https://statuspage.me/) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
 | [StatusPal](https://statuspal.io) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
 | [Statuspage](https://www.atlassian.com/software/statuspage) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
+| [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) | ? | Yes | Yes | ? | ? | ? | ? | Yes | No | No | 2026-12-03 |
 | [UpDown.io](https://updown.io) | ? | ? | Yes | ? | ? | ? | Yes | Yes | No | No | 2026-09-24 |
 | [Upptime](https://github.com/upptime/upptime) | ? | ? | Yes | ? | Yes | ? | Yes | No | Yes | Yes | 2026-09-24 |
 | [Uptime Kuma](https://uptime.kuma.pet) | Yes | ? | Yes | Yes | Yes | ? | Yes | No | Yes | Yes | 2026-09-24 |

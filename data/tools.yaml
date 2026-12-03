@@ -2971,3 +2971,47 @@
       verified_at: 2026-09-24
       sources:
         - https://github.com/statping-ng/statping-ng
+
+- id: trustcomponent-monitoring
+  name: TrustComponent Monitoring
+  homepage: https://www.trustcomponent.com/en/products/monitoring
+  description: Hosted uptime and heartbeat checks with incident tracking and status pages.
+  categories:
+    - monitoring
+    - incident_management
+    - status_page
+  deployment:
+    hosted: true
+    self_hosted: false
+  open_source: false
+  features:
+    http_monitoring:
+      value: supported
+      verified_at: 2026-12-03
+      sources:
+        - https://docs.trustcomponent.com/monitoring/services/
+    tcp_monitoring:
+      value: supported
+      verified_at: 2026-12-03
+      sources:
+        - https://docs.trustcomponent.com/monitoring/services/
+    push_monitoring:
+      value: supported
+      verified_at: 2026-12-03
+      sources:
+        - https://docs.trustcomponent.com/monitoring/services/
+    incident_management:
+      value: supported
+      verified_at: 2026-12-03
+      sources:
+        - https://docs.trustcomponent.com/monitoring/incidents/
+    public_status_page:
+      value: supported
+      verified_at: 2026-12-03
+      sources:
+        - https://docs.trustcomponent.com/monitoring/status-pages/
+    private_status_page:
+      value: supported
+      verified_at: 2026-12-03
+      sources:
+        - https://docs.trustcomponent.com/monitoring/status-pages/
