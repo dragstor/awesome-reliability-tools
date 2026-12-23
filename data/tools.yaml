@@ -2971,3 +2971,40 @@
       verified_at: 2026-09-24
       sources:
         - https://github.com/statping-ng/statping-ng
+
+- id: probectl
+  name: probectl
+  homepage: https://probectl.com
+  description: Self-hosted monitoring with scheduled DNS, TCP, ICMP and HTTP checks from distributed sensors.
+  categories:
+    - monitoring
+  deployment:
+    hosted: false
+    self_hosted: true
+  open_source: false
+  features:
+    dns_monitoring:
+      value: supported
+      verified_at: 2026-12-23
+      sources:
+        - https://github.com/ctlplne/probectl/blob/main/docs/features/active-testing.md#L141
+    tcp_monitoring:
+      value: supported
+      verified_at: 2026-12-23
+      sources:
+        - https://github.com/ctlplne/probectl/blob/main/docs/features/active-testing.md#L139
+    http_monitoring:
+      value: supported
+      verified_at: 2026-12-23
+      sources:
+        - https://github.com/ctlplne/probectl/blob/main/docs/features/active-testing.md#L142
+    icmp_monitoring:
+      value: supported
+      verified_at: 2026-12-23
+      sources:
+        - https://github.com/ctlplne/probectl/blob/main/docs/features/active-testing.md#L138
+    multi_region_monitoring:
+      value: supported
+      verified_at: 2026-12-23
+      sources:
+        - https://github.com/ctlplne/probectl/blob/main/docs/features/active-testing.md#L4-L6
