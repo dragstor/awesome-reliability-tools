@@ -73,6 +73,7 @@ A claim marked **Unknown / unverified** does not mean unsupported. It means we h
 | [WebGazer](https://www.webgazer.io) | Active | Yes | — | — | Yes | Yes | No | No |
 | [ilert](https://www.ilert.com) | Active | — | Yes | Yes | Yes | Yes | No | No |
 | [incident.io](https://incident.io) | Active | — | Yes | Yes | Yes | Yes | No | No |
+| [probectl](https://probectl.com) | Active | Yes | — | — | — | No | Yes | No |
 
 ## Detailed comparisons
 
@@ -107,6 +108,7 @@ A claim marked **Unknown / unverified** does not mean unsupported. It means we h
 | [UptimeFlare](https://github.com/lyc8503/UptimeFlare) | ? | ? | Yes | ? | ? | Yes | ? | Yes | No | Yes | Yes | 2026-09-24 |
 | [UptimeRobot](https://uptimerobot.com) | ? | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No | No | 2026-09-24 |
 | [WebGazer](https://www.webgazer.io) | ? | ? | Yes | Yes | Yes | ? | Yes | Yes | Yes | No | No | 2026-09-24 |
+| [probectl](https://probectl.com) | ? | Yes | Yes | ? | Yes | Yes | ? | Yes | No | Yes | No | 2026-12-23 |
 
 
 ### Incident management
