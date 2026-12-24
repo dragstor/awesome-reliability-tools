@@ -2971,3 +2971,26 @@
       verified_at: 2026-09-24
       sources:
         - https://github.com/statping-ng/statping-ng
+
+- id: isdownnow
+  name: IsDownNow
+  homepage: https://isdownnow.com/
+  description: Free website and online service outage checker providing real-time HTTP reachability tests and public status pages with no signup required.
+  categories:
+    - monitoring
+    - status_page
+  deployment:
+    hosted: true
+    self_hosted: false
+  open_source: false
+  features:
+    http_monitoring:
+      value: supported
+      verified_at: 2026-12-24
+      sources:
+        - https://isdownnow.com/
+    public_status_page:
+      value: supported
+      verified_at: 2026-12-24
+      sources:
+        - https://isdownnow.com/
